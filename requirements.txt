@@ -1,0 +1,7 @@
+jupyter
+matplotlib
+numpy
+opencv-python-headless
+Pillow
+scipy
+tabulate
